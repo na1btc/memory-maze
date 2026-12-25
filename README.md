@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/thumb.png" alt="Memory Maze — a gothic porcelain-doll roguelike lit by candlelight" width="100%">
+  <img src="thumb.png" alt="Memory Maze — a gothic porcelain-doll roguelike lit by candlelight" width="100%">
 </p>
 
 <h1 align="center">Memory Maze · 记忆迷宫</h1>
